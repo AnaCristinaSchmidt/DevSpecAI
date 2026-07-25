@@ -1,0 +1,27 @@
+# Build
+bin/
+obj/
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/settings.json
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# User files
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
